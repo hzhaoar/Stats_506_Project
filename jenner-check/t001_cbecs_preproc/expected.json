@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-29T07:36:03.656552Z",
+  "_captured_run_id": "r_e77f402b7c84420e800921c37f190b77",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: There were 11 observations read from the data set OUT_LIB.CBECS.",
+    "NOTE: The data set OUT_LIB.CBECS has 10 observations and 9 variables.",
+    "10 records created in ./cbecs_csv.csv from OUT_LIB.CBECS."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

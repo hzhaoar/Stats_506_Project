@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cbecs_preproc",
+  "source_file": "proj_preproc.sas",
+  "source_blob_sha": "883711822cea65f6059f9a85099e82b7254e5c68",
+  "source_commit": "4e299686a1fd8d8a6b3e533937f6b024d77390f6",
+  "notes": "CBECS preprocessing script; libname paths pointed at ./input and ., raw CBECS file replaced by a 12-row stand-in with the same columns; analysis steps unchanged."
+}

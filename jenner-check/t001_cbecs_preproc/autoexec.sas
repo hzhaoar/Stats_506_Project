@@ -1,0 +1,22 @@
+options obs=100; /* cap input rows for the captured run */
+
+/* Small stand-in for the CBECS 2018 public-use file the script reads */
+libname in_lib "./input";
+data in_lib.cbecs2018_final_public_20221205;
+  input PBA EGYUSED ELUSED NGUSED FKUSED PRUSED STUSED HWUSED CWUSED WOUSED COUSED SOUSED OTUSED
+        SQFT BLDSHP NFLOOR FLCEILHT GLSSPC YRCONC FINALWT;
+  datalines;
+2 1 1 1 2 2 2 2 2 2 2 2 2 210000 6 994 12 3 2 2.17
+2 1 1 1 1 2 2 2 2 2 2 2 2 28000 11 5 8 3 6 312.77
+8 1 1 2 2 2 2 2 2 2 2 2 2 2100 2 1 9 3 6 1218.03
+5 1 1 1 2 1 2 2 2 2 2 2 2 240000 2 1 25 2 9 69.60
+5 1 1 1 2 2 2 2 2 2 2 2 1 295000 1 1 30 1 4 199.58
+5 2 2 2 2 2 2 2 2 2 2 2 2 5000 1 1 10 1 4 50.00
+14 1 1 1 2 2 2 1 2 2 2 2 2 94000 9 2 8 2 7 99.04
+14 1 1 2 2 2 2 2 2 2 2 2 2 41000 2 2 8 3 8 324.59
+5 1 1 1 1 1 2 2 2 2 2 2 2 122000 1 2 20 3 4 15.06
+25 1 1 1 2 2 2 2 2 2 2 2 2 96000 1 1 12 1 8 245.01
+25 1 1 1 2 2 2 1 2 2 2 2 2 7500 1 1 20 2 5 14.90
+7 1 1 1 1 2 2 2 2 2 2 2 2 350000 9 5 12 4 5 17.76
+;
+run;
